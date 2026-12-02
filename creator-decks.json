@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-01",
-  "updatedAt": "2026-12-01T09:26:11.593Z",
+  "updated": "2026-12-02",
+  "updatedAt": "2026-12-02T15:38:51.374Z",
   "decks": [
+    {
+      "creator": "Alexander Coccia",
+      "video": "The meta is DOOMED!! HONEST REVIEW of DR. DOOM DOOMSDAY  | Marvel Snap",
+      "url": "https://www.youtube.com/watch?v=_KL1kFUJXLA",
+      "published": "2026-12-02",
+      "name": "Doomsday 2099",
+      "ids": [
+        "AntiPolarMagneto",
+        "ArthurPendragon",
+        "CaptainBritain",
+        "CaptainMarvel",
+        "Doom2099",
+        "DrDoom",
+        "DrDoomDoomsday",
+        "GambitAndShangChi",
+        "InvisibleWomanAndNamor",
+        "IronLad",
+        "Moondragon",
+        "PsylockeFracturedFrontier"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/AntiPolarMagneto-ArthurPendragon-CaptainBritain-CaptainMarvel-Doom2099-DrDoom-DrDoomDoomsday-GambitAndShangChi-InvisibleWomanAndNamor-IronLad-Moondragon-PsylockeFracturedFrontier_Doomsday%202099?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Alexander Coccia",
+      "video": "The meta is DOOMED!! HONEST REVIEW of DR. DOOM DOOMSDAY  | Marvel Snap",
+      "url": "https://www.youtube.com/watch?v=_KL1kFUJXLA",
+      "published": "2026-12-02",
+      "name": "Doomsday Hawk",
+      "ids": [
+        "CassandraNova",
+        "Darkhawk",
+        "DrDoomDoomsday",
+        "Korg",
+        "Rockslide",
+        "SilverSable",
+        "Terrax",
+        "VampireAmericaChavez",
+        "VampireDeaconFrost",
+        "VampireEnchantress",
+        "VampireKillmonger",
+        "ZombieBlade"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/CassandraNova-Darkhawk-DrDoomDoomsday-Korg-Rockslide-SilverSable-Terrax-VampireAmericaChavez-VampireDeaconFrost-VampireEnchantress-VampireKillmonger-ZombieBlade_Doomsday%20Hawk?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Unfitparrot",
+      "video": "The Doomsday season is already INSANE with Doomsday Darkhawk!  - Marvel Snap Deck Highlight",
+      "url": "https://www.youtube.com/watch?v=9LqinCTko68",
+      "published": "2026-12-02",
+      "name": "DarkDoom",
+      "ids": [
+        "AntiPolarMagneto",
+        "Darkhawk",
+        "Domino",
+        "DrDoomDoomsday",
+        "Iceman",
+        "IronLad",
+        "JaneFosterFracturedFrontier",
+        "Klaw",
+        "Korg",
+        "Rockslide",
+        "SpiderManBrandNewDay",
+        "Terrax"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/AntiPolarMagneto-Darkhawk-Domino-DrDoomDoomsday-Iceman-IronLad-JaneFosterFracturedFrontier-Klaw-Korg-Rockslide-SpiderManBrandNewDay-Terrax_DarkDoom"
+    },
     {
       "creator": "Coougarrr",
       "video": "Marvel Snap's New Cards Could CHANGE EVERYTHING",
@@ -569,28 +635,6 @@
         "ZombieMisterFantastic"
       ],
       "untapped": "https://snap.untapped.gg/en/decks/AntMan-BlueMarvel-ElderDragonOfTheMoon-Gilgamesh-KaZar-Lancelot-MarvelBoy-Nightcrawler-Shanna-SpiderManBrandNewDay-SquirrelGirl-ZombieMisterFantastic_Elder%20Dragon%20of%20the%20Moon?utm_medium=affiliate&utm_campaign=alexcoccia"
-    },
-    {
-      "creator": "Unfitparrot",
-      "video": "Moon Rocks! The best deck just got better!!  - Marvel Snap Deck Highlight",
-      "url": "https://www.youtube.com/watch?v=80x7zZuxHoo",
-      "published": "2026-11-18",
-      "name": "Dragon Rocks",
-      "ids": [
-        "BlueMarvel",
-        "Debrii",
-        "ElderDragonOfTheMoon",
-        "Herbie",
-        "LunaSnow",
-        "Mockingbird",
-        "Ozymandias",
-        "Patriot",
-        "Rhino",
-        "Sandstorm",
-        "SeleneHorseman",
-        "ShadowKing"
-      ],
-      "untapped": "https://snap.untapped.gg/en/decks/BlueMarvel-Debrii-ElderDragonOfTheMoon-Herbie-LunaSnow-Mockingbird-Ozymandias-Patriot-Rhino-Sandstorm-SeleneHorseman-ShadowKing_Dragon%20Rocks"
     }
   ],
   "redditChecked": [
