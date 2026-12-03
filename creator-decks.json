@@ -1,11 +1,33 @@
 {
-  "updated": "2026-12-02",
-  "updatedAt": "2026-12-02T16:06:57.201Z",
+  "updated": "2026-12-03",
+  "updatedAt": "2026-12-03T20:14:22.658Z",
   "decks": [
     {
+      "creator": "Unfitparrot",
+      "video": "I can't believe they made this deck BETTER! Doom 2099 gets an UPGRADE!  - Marvel Snap Deck Highlight",
+      "url": "https://www.youtube.com/watch?v=n7949wDeeQQ",
+      "published": "2026-12-03",
+      "name": "IW Namor and Dooms",
+      "ids": [
+        "ArthurPendragon",
+        "CalibanHorseman",
+        "CosmicGhostRider",
+        "Doom2099",
+        "DrDoom",
+        "GalactusFirstSteps",
+        "InvisibleWomanAndNamor",
+        "IronLad",
+        "Moondragon",
+        "Mordred",
+        "Psylocke",
+        "RogueScionOfDivision"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/ArthurPendragon-CalibanHorseman-CosmicGhostRider-Doom2099-DrDoom-GalactusFirstSteps-InvisibleWomanAndNamor-IronLad-Moondragon-Mordred-Psylocke-RogueScionOfDivision_IW%20Namor%20and%20Dooms"
+    },
+    {
       "creator": "Alexander Coccia",
-      "video": "The meta is DOOMED!! HONEST REVIEW of DR. DOOM DOOMSDAY  | Marvel Snap",
-      "url": "https://www.youtube.com/watch?v=_KL1kFUJXLA",
+      "video": "An HONEST REVIEW of INVISIBLE WOMAN & NAMOR | Marvel Snap",
+      "url": "https://www.youtube.com/watch?v=CELagBOprE4",
       "published": "2026-12-02",
       "name": "Doomsday 2099",
       "ids": [
@@ -23,6 +45,28 @@
         "PsylockeFracturedFrontier"
       ],
       "untapped": "https://snap.untapped.gg/en/decks/AntiPolarMagneto-ArthurPendragon-CaptainBritain-CaptainMarvel-Doom2099-DrDoom-DrDoomDoomsday-GambitAndShangChi-InvisibleWomanAndNamor-IronLad-Moondragon-PsylockeFracturedFrontier_Doomsday%202099?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Alexander Coccia",
+      "video": "An HONEST REVIEW of INVISIBLE WOMAN & NAMOR | Marvel Snap",
+      "url": "https://www.youtube.com/watch?v=CELagBOprE4",
+      "published": "2026-12-02",
+      "name": "Doomsday Surfer",
+      "ids": [
+        "Brood",
+        "CaptainCarter",
+        "Forge",
+        "GambitAndShangChi",
+        "InvisibleWomanAndNamor",
+        "JeffTheBabyDolphin",
+        "Killmonger",
+        "Nova",
+        "SebastianShaw",
+        "Sera",
+        "SilverSurfer",
+        "Venus"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/Brood-CaptainCarter-Forge-GambitAndShangChi-InvisibleWomanAndNamor-JeffTheBabyDolphin-Killmonger-Nova-SebastianShaw-Sera-SilverSurfer-Venus_Doomsday%20Surfer?utm_medium=affiliate&utm_campaign=alexcoccia"
     },
     {
       "creator": "Alexander Coccia",
