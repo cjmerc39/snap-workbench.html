@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-08",
-  "updatedAt": "2026-12-08T06:49:10.226Z",
+  "updated": "2026-12-09",
+  "updatedAt": "2026-12-09T04:09:47.095Z",
   "decks": [
+    {
+      "creator": "Alexander Coccia",
+      "video": "An HONEST REVIEW of YELENA BELOVA | Marvel Snap",
+      "url": "https://www.youtube.com/watch?v=FaDFWIUabt0",
+      "published": "2026-12-09",
+      "name": "Elsa-Belova",
+      "ids": [
+        "Angela",
+        "ElsaBloodstone",
+        "KateBishop",
+        "KittyPryde",
+        "Lockheed",
+        "Nightcrawler",
+        "ShouLao",
+        "SpiderManBrandNewDay",
+        "SuperiorIronMan",
+        "Thena",
+        "Venus",
+        "YelenaBelovaDoomsday"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/Angela-ElsaBloodstone-KateBishop-KittyPryde-Lockheed-Nightcrawler-ShouLao-SpiderManBrandNewDay-SuperiorIronMan-Thena-Venus-YelenaBelovaDoomsday_Elsa-Belova?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Alexander Coccia",
+      "video": "An HONEST REVIEW of YELENA BELOVA | Marvel Snap",
+      "url": "https://www.youtube.com/watch?v=FaDFWIUabt0",
+      "published": "2026-12-09",
+      "name": "Yelena EOT (UT)",
+      "ids": [
+        "AdamWarlock",
+        "BlackCat",
+        "Havok",
+        "HydraBob",
+        "InvisibleWomanFirstSteps",
+        "Isca",
+        "Jocasta",
+        "Prodigy",
+        "Sunspot",
+        "Thena",
+        "Venus",
+        "YelenaBelovaDoomsday"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/AdamWarlock-BlackCat-Havok-HydraBob-InvisibleWomanFirstSteps-Isca-Jocasta-Prodigy-Sunspot-Thena-Venus-YelenaBelovaDoomsday_Yelena%20EOT%20(UT)?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Unfitparrot",
+      "video": "Marvel Snaps most HATED DECK might be back... - Marvel Snap Deck Highlight",
+      "url": "https://www.youtube.com/watch?v=KErPeAuZmEI",
+      "published": "2026-12-09",
+      "name": "Dragon this deck Back",
+      "ids": [
+        "Agony",
+        "Cosmo",
+        "KittyPryde",
+        "Maverick",
+        "Merlin",
+        "ScarletSpider",
+        "ShouLao",
+        "SpiderManBrandNewDay",
+        "VampireKillmonger",
+        "Venus",
+        "Wasp",
+        "YelenaBelovaDoomsday"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/Agony-Cosmo-KittyPryde-Maverick-Merlin-ScarletSpider-ShouLao-SpiderManBrandNewDay-VampireKillmonger-Venus-Wasp-YelenaBelovaDoomsday_Dragon%20this%20deck%20Back"
+    },
     {
       "creator": "Alexander Coccia",
       "video": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #212",
@@ -720,49 +786,6 @@
         "Zabu"
       ],
       "untapped": "https://snap.untapped.gg/en/decks/AntiPolarMagneto-ArthurPendragon-CaptainBritain-CaptainMarvel-EnSabahNur-IronLad-Jubilee-JubileeSilverSurfer-Mordred-Surge-WolverineHorseman-Zabu_Arthur?utm_medium=affiliate&utm_campaign=alexcoccia"
-    },
-    {
-      "creator": "Coougarrr",
-      "video": "My Secret Tech to Make Daken MORE POWERFUL | Marvel Snap",
-      "url": "https://www.youtube.com/watch?v=S56JenDtXtY",
-      "published": "2026-11-25",
-      "name": "",
-      "ids": [
-        "MajesticWingbeat",
-        "Quinjet",
-        "NicoMinoru",
-        "KnightsVow",
-        "Surge",
-        "GrandMaster",
-        "LinLie",
-        "Bullseye",
-        "Killmonger",
-        "Daken",
-        "MotherAskani",
-        "MoonGirl"
-      ]
-    },
-    {
-      "creator": "Unfitparrot",
-      "video": "Explosive Black Knight Combo! This deck plays EVERY CARD!- Marvel Snap Deck Highlight",
-      "url": "https://www.youtube.com/watch?v=JSOsn4dsaCo",
-      "published": "2026-11-25",
-      "name": "Polar Night",
-      "ids": [
-        "AntiPolarMagneto",
-        "ArthurPendragon",
-        "Blink",
-        "CalibanHorseman",
-        "Domino",
-        "DragonLord",
-        "EnSabahNur",
-        "Jubilee",
-        "MobiusMMobius",
-        "Quicksilver",
-        "SirPercyBlackKnight",
-        "WolverineHorseman"
-      ],
-      "untapped": "https://snap.untapped.gg/en/decks/AntiPolarMagneto-ArthurPendragon-Blink-CalibanHorseman-Domino-DragonLord-EnSabahNur-Jubilee-MobiusMMobius-Quicksilver-SirPercyBlackKnight-WolverineHorseman_Polar%20Night"
     }
   ],
   "redditChecked": [
