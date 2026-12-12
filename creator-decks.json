@@ -1,7 +1,227 @@
 {
-  "updated": "2026-12-11",
-  "updatedAt": "2026-12-11T10:09:39.133Z",
+  "updated": "2026-12-12",
+  "updatedAt": "2026-12-12T10:10:24.675Z",
   "decks": [
+    {
+      "creator": "Alexander Coccia",
+      "video": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #213",
+      "url": "https://www.youtube.com/watch?v=QNa475PeIps",
+      "published": "2026-12-11",
+      "name": "Doom",
+      "ids": [
+        "AntiPolarMagneto",
+        "ArthurPendragon",
+        "CaptainBritain",
+        "CosmicGhostRider",
+        "Doom2099",
+        "DrDoom",
+        "DrDoomDoomsday",
+        "IronLad",
+        "Mordred",
+        "RogueScionOfDivision",
+        "SirPercyBlackKnight",
+        "SuperSkrull"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/AntiPolarMagneto-ArthurPendragon-CaptainBritain-CosmicGhostRider-Doom2099-DrDoom-DrDoomDoomsday-IronLad-Mordred-RogueScionOfDivision-SirPercyBlackKnight-SuperSkrull_Doom?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Alexander Coccia",
+      "video": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #213",
+      "url": "https://www.youtube.com/watch?v=QNa475PeIps",
+      "published": "2026-12-11",
+      "name": "Arthur",
+      "ids": [
+        "AntiPolarMagneto",
+        "ArthurPendragon",
+        "CaptainBritain",
+        "EnSabahNur",
+        "IronLad",
+        "JubileeSilverSurfer",
+        "Lancelot",
+        "Mordred",
+        "SirPercyBlackKnight",
+        "Surge",
+        "WolverineHorseman",
+        "Zabu"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/AntiPolarMagneto-ArthurPendragon-CaptainBritain-EnSabahNur-IronLad-JubileeSilverSurfer-Lancelot-Mordred-SirPercyBlackKnight-Surge-WolverineHorseman-Zabu_Arthur?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Alexander Coccia",
+      "video": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #213",
+      "url": "https://www.youtube.com/watch?v=QNa475PeIps",
+      "published": "2026-12-11",
+      "name": "Magneto",
+      "ids": [
+        "AntiPolarMagneto",
+        "Dracula",
+        "DragonLord",
+        "EnSabahNur",
+        "FinFangFoom",
+        "Giganto",
+        "Infinaut",
+        "IronLad",
+        "Jubilee",
+        "MonstroOctopus",
+        "Mordred",
+        "SirPercyBlackKnight"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/AntiPolarMagneto-Dracula-DragonLord-EnSabahNur-FinFangFoom-Giganto-Infinaut-IronLad-Jubilee-MonstroOctopus-Mordred-SirPercyBlackKnight_Magneto?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Alexander Coccia",
+      "video": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #213",
+      "url": "https://www.youtube.com/watch?v=QNa475PeIps",
+      "published": "2026-12-11",
+      "name": "Doomhawk",
+      "ids": [
+        "BaronMordo",
+        "CassandraNova",
+        "Darkhawk",
+        "DrDoomDoomsday",
+        "GrandMaster",
+        "Iceman",
+        "IronLad",
+        "Korg",
+        "MasterMold",
+        "Rockslide",
+        "Ronan",
+        "Terrax"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/BaronMordo-CassandraNova-Darkhawk-DrDoomDoomsday-GrandMaster-Iceman-IronLad-Korg-MasterMold-Rockslide-Ronan-Terrax_Doomhawk?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Alexander Coccia",
+      "video": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #213",
+      "url": "https://www.youtube.com/watch?v=QNa475PeIps",
+      "published": "2026-12-11",
+      "name": "Yelena Belova Doomsday",
+      "ids": [
+        "Agony",
+        "AmericaChavez",
+        "JeffTheBabyDolphin",
+        "JubileeSilverSurfer",
+        "Maverick",
+        "MrSinister",
+        "Prodigy",
+        "SpiderManBrandNewDay",
+        "Stick",
+        "Surge",
+        "Venus",
+        "YelenaBelovaDoomsday"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/Agony-AmericaChavez-JeffTheBabyDolphin-JubileeSilverSurfer-Maverick-MrSinister-Prodigy-SpiderManBrandNewDay-Stick-Surge-Venus-YelenaBelovaDoomsday_Yelena%20Belova%20Doomsday?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Alexander Coccia",
+      "video": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #213",
+      "url": "https://www.youtube.com/watch?v=QNa475PeIps",
+      "published": "2026-12-11",
+      "name": "Venus",
+      "ids": [
+        "AdamWarlock",
+        "AmericaChavez",
+        "ElsaBloodstone",
+        "JaneFosterFracturedFrontier",
+        "MarvelBoy",
+        "NicoMinoru",
+        "Nightcrawler",
+        "SpiderHam",
+        "SpiderManBrandNewDay",
+        "Stardust",
+        "ThanosFracturedFrontier",
+        "Venus"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/AdamWarlock-AmericaChavez-ElsaBloodstone-JaneFosterFracturedFrontier-MarvelBoy-NicoMinoru-Nightcrawler-SpiderHam-SpiderManBrandNewDay-Stardust-ThanosFracturedFrontier-Venus_Venus?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Alexander Coccia",
+      "video": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #213",
+      "url": "https://www.youtube.com/watch?v=QNa475PeIps",
+      "published": "2026-12-11",
+      "name": "High Evo",
+      "ids": [
+        "Abomination",
+        "Armor",
+        "Cyclops",
+        "Enchantress",
+        "HighEvolutionary",
+        "Hulk",
+        "MistyKnight",
+        "Scorpion",
+        "ShangChi",
+        "Shocker",
+        "Sunspot",
+        "TheThing"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/Abomination-Armor-Cyclops-Enchantress-HighEvolutionary-Hulk-MistyKnight-Scorpion-ShangChi-Shocker-Sunspot-TheThing_High%20Evo?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Alexander Coccia",
+      "video": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #213",
+      "url": "https://www.youtube.com/watch?v=QNa475PeIps",
+      "published": "2026-12-11",
+      "name": "Yelena Belova Doomsday",
+      "ids": [
+        "AdamWarlock",
+        "Fantasticar",
+        "Havok",
+        "InvisibleWomanFirstSteps",
+        "Isca",
+        "Jocasta",
+        "Prodigy",
+        "SpiderManBrandNewDay",
+        "Sunspot",
+        "Thena",
+        "Venus",
+        "YelenaBelovaDoomsday"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/AdamWarlock-Fantasticar-Havok-InvisibleWomanFirstSteps-Isca-Jocasta-Prodigy-SpiderManBrandNewDay-Sunspot-Thena-Venus-YelenaBelovaDoomsday_Yelena%20Belova%20Doomsday?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Alexander Coccia",
+      "video": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #213",
+      "url": "https://www.youtube.com/watch?v=QNa475PeIps",
+      "published": "2026-12-11",
+      "name": "Galactus",
+      "ids": [
+        "ArnimZola",
+        "BlackPanther",
+        "Carnage",
+        "FastballSpecial",
+        "Galactus",
+        "Magik",
+        "Nimrod",
+        "Shuri",
+        "SymbioteSpiderMan",
+        "ThePhoenixForce",
+        "Tombstone",
+        "Venom"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/ArnimZola-BlackPanther-Carnage-FastballSpecial-Galactus-Magik-Nimrod-Shuri-SymbioteSpiderMan-ThePhoenixForce-Tombstone-Venom_Galactus?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
+    {
+      "creator": "Alexander Coccia",
+      "video": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #213",
+      "url": "https://www.youtube.com/watch?v=QNa475PeIps",
+      "published": "2026-12-11",
+      "name": "Man Spider",
+      "ids": [
+        "AbsorbingMan",
+        "Agony",
+        "ArnimZola",
+        "BlackPanther",
+        "Hulkbuster",
+        "LunaSnow",
+        "Magik",
+        "ManSpider",
+        "PeniParker",
+        "RavonnaRenslayer",
+        "SymbioteSpiderMan",
+        "Taskmaster"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/AbsorbingMan-Agony-ArnimZola-BlackPanther-Hulkbuster-LunaSnow-Magik-ManSpider-PeniParker-RavonnaRenslayer-SymbioteSpiderMan-Taskmaster_Man%20Spider?utm_medium=affiliate&utm_campaign=alexcoccia"
+    },
     {
       "creator": "Alexander Coccia",
       "video": "An HONEST REVIEW of YELENA BELOVA | Marvel Snap",
@@ -67,28 +287,6 @@
         "YelenaBelovaDoomsday"
       ],
       "untapped": "https://snap.untapped.gg/en/decks/Agony-Cosmo-KittyPryde-Maverick-Merlin-ScarletSpider-ShouLao-SpiderManBrandNewDay-VampireKillmonger-Venus-Wasp-YelenaBelovaDoomsday_Dragon%20this%20deck%20Back"
-    },
-    {
-      "creator": "Alexander Coccia",
-      "video": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #212",
-      "url": "https://www.youtube.com/watch?v=zlqUb0xlG64",
-      "published": "2026-12-06",
-      "name": "Venus",
-      "ids": [
-        "AdamWarlock",
-        "AmericaChavez",
-        "ElsaBloodstone",
-        "JaneFosterFracturedFrontier",
-        "MarvelBoy",
-        "NicoMinoru",
-        "Nightcrawler",
-        "SpiderHam",
-        "SpiderManBrandNewDay",
-        "Stardust",
-        "ThanosFracturedFrontier",
-        "Venus"
-      ],
-      "untapped": "https://snap.untapped.gg/en/decks/AdamWarlock-AmericaChavez-ElsaBloodstone-JaneFosterFracturedFrontier-MarvelBoy-NicoMinoru-Nightcrawler-SpiderHam-SpiderManBrandNewDay-Stardust-ThanosFracturedFrontier-Venus_Venus?utm_medium=affiliate&utm_campaign=alexcoccia"
     },
     {
       "creator": "Alexander Coccia",
