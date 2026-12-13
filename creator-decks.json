@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12",
-  "updatedAt": "2026-12-12T10:35:08.456Z",
+  "updated": "2026-12-13",
+  "updatedAt": "2026-12-13T08:33:14.638Z",
   "decks": [
     {
       "creator": "Alexander Coccia",
@@ -701,69 +701,6 @@
         "Terrax"
       ],
       "untapped": "https://snap.untapped.gg/en/decks/AntiPolarMagneto-Darkhawk-Domino-DrDoomDoomsday-Iceman-IronLad-JaneFosterFracturedFrontier-Klaw-Korg-Rockslide-SpiderManBrandNewDay-Terrax_DarkDoom"
-    },
-    {
-      "creator": "Coougarrr",
-      "video": "Marvel Snap's New Cards Could CHANGE EVERYTHING",
-      "url": "https://www.youtube.com/watch?v=fYU_bE7t210",
-      "published": "2026-11-29",
-      "name": "",
-      "ids": [
-        "Quinjet",
-        "Blade",
-        "GrandMaster",
-        "Valentina",
-        "GhostTheFirstRider",
-        "EsmeCuckoo",
-        "LadySif",
-        "LunaSnow",
-        "IronMan",
-        "Gorr",
-        "Khonshu",
-        "DrDoomDoomsday"
-      ]
-    },
-    {
-      "creator": "Coougarrr",
-      "video": "Marvel Snap's New Cards Could CHANGE EVERYTHING",
-      "url": "https://www.youtube.com/watch?v=fYU_bE7t210",
-      "published": "2026-11-29",
-      "name": "",
-      "ids": [
-        "RavonnaRenslayer",
-        "GrandMaster",
-        "Sage",
-        "Mystique",
-        "Magik",
-        "GambitAndShangChi",
-        "ShadowKing",
-        "Moonstone",
-        "AntiVenom",
-        "IronMan",
-        "Valkyrie",
-        "Gorr"
-      ]
-    },
-    {
-      "creator": "Coougarrr",
-      "video": "Marvel Snap's New Cards Could CHANGE EVERYTHING",
-      "url": "https://www.youtube.com/watch?v=fYU_bE7t210",
-      "published": "2026-11-29",
-      "name": "",
-      "ids": [
-        "Moondragon",
-        "InvisibleWomanAndNamor",
-        "CalibanHorseman",
-        "Mordred",
-        "ArthurPendragon",
-        "EnSabahNur",
-        "Doom2099",
-        "IronLad",
-        "CosmicGhostRider",
-        "Legion",
-        "DrDoom",
-        "AntiPolarMagneto"
-      ]
     }
   ],
   "redditChecked": [
