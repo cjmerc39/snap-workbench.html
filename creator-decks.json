@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-17",
-  "updatedAt": "2026-12-17T23:35:19.875Z",
+  "updated": "2026-12-18",
+  "updatedAt": "2026-12-18T22:48:11.964Z",
   "decks": [
+    {
+      "creator": "Unfitparrot",
+      "video": "FINALLY! This OTA just made Helicarrier my FAVORITE CARD! - Marvel Snap Deck Highlight",
+      "url": "https://www.youtube.com/watch?v=ykOsyfCkl5c",
+      "published": "2026-12-18",
+      "name": "Helli H",
+      "ids": [
+        "BlackKnight",
+        "Blade",
+        "ColleenWing",
+        "CorvusGlaive",
+        "Helicarrier",
+        "Morbius",
+        "RedShift",
+        "Swarm",
+        "SwordMaster",
+        "TheCollector",
+        "VictoriaHand",
+        "WeaponH"
+      ],
+      "untapped": "https://snap.untapped.gg/en/decks/BlackKnight-Blade-ColleenWing-CorvusGlaive-Helicarrier-Morbius-RedShift-Swarm-SwordMaster-TheCollector-VictoriaHand-WeaponH_Helli%20H"
+    },
     {
       "creator": "Unfitparrot",
       "video": "Both Professor Xs make for a new UNSTOPPABLE deck! - Marvel Snap Deck Highlight",
@@ -573,90 +595,6 @@
         "Moondragon"
       ],
       "untapped": "https://snap.untapped.gg/en/decks/AntiPolarMagneto-ArthurPendragon-CaptainBritain-CosmicGhostRider-Doom2099-DrDoom-DrDoomDoomsday-DragonLord-GambitAndShangChi-InvisibleWomanAndNamor-IronLad-Moondragon_Doom?utm_medium=affiliate&utm_campaign=alexcoccia"
-    },
-    {
-      "creator": "Coougarrr",
-      "video": "They BREAK Your Favorite Archetypes | Marvel Snap",
-      "url": "https://www.youtube.com/watch?v=NjxfltDSnkQ",
-      "published": "2026-12-04",
-      "name": "",
-      "ids": [
-        "RavonnaRenslayer",
-        "MrFantastic",
-        "Mystique",
-        "Magik",
-        "Prodigy",
-        "PsylockeFracturedFrontier",
-        "LunaSnow",
-        "DoomWitch",
-        "Moonstone",
-        "IronMan",
-        "Sera",
-        "Onslaught"
-      ]
-    },
-    {
-      "creator": "Coougarrr",
-      "video": "They BREAK Your Favorite Archetypes | Marvel Snap",
-      "url": "https://www.youtube.com/watch?v=NjxfltDSnkQ",
-      "published": "2026-12-04",
-      "name": "",
-      "ids": [
-        "KittyPryde",
-        "Agony",
-        "SpiderManBrandNewDay",
-        "Thena",
-        "JeffTheBabyDolphin",
-        "LukeCage",
-        "YelenaBelovaDoomsday",
-        "Mysterio",
-        "Maverick",
-        "Venus",
-        "Prodigy",
-        "ShouLao"
-      ]
-    },
-    {
-      "creator": "Coougarrr",
-      "video": "They BREAK Your Favorite Archetypes | Marvel Snap",
-      "url": "https://www.youtube.com/watch?v=NjxfltDSnkQ",
-      "published": "2026-12-04",
-      "name": "",
-      "ids": [
-        "MajesticWingbeat",
-        "Quinjet",
-        "NicoMinoru",
-        "KnightsVow",
-        "VictoriaHand",
-        "IronPatriot",
-        "LinLie",
-        "MrFantasticAndBeast",
-        "Frigga",
-        "ShadowKing",
-        "MoonGirl",
-        "GambitHorseman"
-      ]
-    },
-    {
-      "creator": "Coougarrr",
-      "video": "They BREAK Your Favorite Archetypes | Marvel Snap",
-      "url": "https://www.youtube.com/watch?v=NjxfltDSnkQ",
-      "published": "2026-12-04",
-      "name": "",
-      "ids": [
-        "Quinjet",
-        "KingEitri",
-        "CyclopsDoomsday",
-        "LadyBullseye",
-        "Scorpion",
-        "JaneFosterFracturedFrontier",
-        "LunaSnow",
-        "Wong",
-        "GambitHorseman",
-        "ThanosFracturedFrontier",
-        "Agamotto",
-        "ScorpionBrandNewDay"
-      ]
     }
   ],
   "redditChecked": [
